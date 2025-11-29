@@ -1,0 +1,3 @@
+Flask App Using HTML
+
+This project demonstrates a basic Flask web application that renders HTML pages using templates. Flask is a lightweight Python framework that helps build web apps quickly. The app uses the templates folder to store HTML files and serves them through routes defined in app.py. When a user visits a route, Flask loads the corresponding HTML template using render_template(). You can add CSS, JavaScript, and dynamic content using Jinja2 syntax inside the HTML files. This setup is ideal for beginners learning backend-to-frontend integration and building simple web pages or forms with Python and HTML.
